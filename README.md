@@ -126,11 +126,16 @@ The Customer Intelligence Platform has completed its historical analytical devel
 - **Four automated tests passed** using Python's `unittest` framework.
 - Corrected model achieved **0.6202 ROC-AUC** and **0.0337 PR-AUC** on the chronological validation dataset.
 
-### Remaining work
+### Future Enhancements
 
-Before presenting the platform as a finalized portfolio deliverable, the repository documentation, dependencies, GitHub changes, and reproducibility instructions should be reviewed.
+The Customer Intelligence Platform demonstrates an end-to-end analytical workflow, including customer feature engineering, repeat-purchase prediction, customer segmentation, retention diagnostics, and business intelligence reporting.
 
-Production deployment, prospective monitoring, and randomized retention experiments remain future development opportunities.
+Potential future enhancements include:
+
+- **Production deployment:** Automating model execution and integrating customer scores into operational workflows.
+- **Model monitoring:** Tracking prediction quality, feature drift, and changes in customer purchasing behavior.
+- **Experimentation:** Conducting randomized retention experiments to evaluate the impact of targeted customer engagement strategies.
+- **Continuous improvement:** Exploring additional customer behavior features and alternative modeling approaches.
 
 
 ### Reproducible Strict-Retention Scoring
